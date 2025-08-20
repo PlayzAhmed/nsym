@@ -1,0 +1,115 @@
+/* NSYM Landing Page Styles */
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, var(--primary-light) 55%, var(--primary) 100%);
+    color: var(--white);
+    padding: 5rem 0 3rem 0;
+    text-align: center;
+    position: relative;
+}
+.hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+}
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: var(--secondary);
+}
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+.btn {
+    padding: 0.8rem 2.2rem;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    box-shadow: var(--shadow);
+    display: inline-block;
+}
+.btn-primary {
+    background: var(--white);
+    color: var(--primary);
+    border: 2px solid var(--white);
+}
+.btn-primary:hover {
+    background: var(--primary-light);
+    color: var(--white);
+}
+.btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+.btn-secondary:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* Features Section */
+.features {
+    background: var(--secondary);
+    padding: 4rem 0 3rem 0;
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+.feature-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.feature-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 32px rgba(37, 99, 235, 0.12);
+}
+.feature-card h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+.feature-card p {
+    color: var(--gray);
+    font-size: 1rem;
+}
+
+/* CTA Section */
+.cta {
+    background: var(--primary);
+    color: var(--white);
+    padding: 3rem 0;
+    text-align: center;
+}
+.cta-content h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .features-grid {
+        gap: 1.2rem;
+    }
+}
+@media (max-width: 600px) {
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
